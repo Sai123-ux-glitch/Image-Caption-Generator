@@ -1,0 +1,20 @@
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Virtual environment
+cnn/
+
+# Large data and model files
+flickr8k/
+output/
+tokenizer.pkl
+*.pkl
+model.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
